@@ -245,16 +245,4 @@ No se realizaron cambios de portabilidad en esta iteración. El comportamiento s
 - [Cambio previo conservado](../../batch/train_model.py)
 - Commit de implementación y pruebas: `df5ddb91c3488904ca92daaa106e5097474590d8`
 
-## 9. Lista de revisión antes de entregar
 
-- [x] El reporte identifica el commit final y el entorno realmente usado.
-- [x] La vista estática muestra responsabilidades y dependencias rastreables al código.
-- [x] La vista física separa los nodos/entornos reales y no confunde componente con contenedor Docker.
-- [x] La vista dinámica explica un escenario observable en tiempo de ejecución.
-- [x] Las tres vistas describen la misma versión y usan nombres coherentes.
-- [x] Cada caja y relación importante tiene evidencia o está marcada como pendiente/inferencia.
-- [x] La mejora y sus exclusiones están delimitadas.
-- [x] Los criterios de aceptación se relacionan con pruebas ejecutadas.
-- [x] Los resultados no probados y las limitaciones se declaran claramente.
-- [x] Los cambios previos del repositorio se conservaron y los cambios propios se identifican.
-- [ ] Completar nombre y grupo en la Sección 1 y revisar con tus palabras la Sección 7 antes de subir.
