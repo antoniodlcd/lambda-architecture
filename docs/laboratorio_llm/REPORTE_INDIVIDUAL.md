@@ -4,9 +4,8 @@
 
 | Dato | Información |
 |---|---|
-| Nombre de quien entrega | `PENDIENTE` |
-| Grupo y equipo, si aplica | `PENDIENTE` |
-| Repositorio o copia evaluada | `https://github.com/jrruiz68/lambda-architecture.git` (`Arquitectura Lambda Pura/lambda-architecture`) |
+| Nombre | `Ángel Antonio de la Cruz Díaz` |
+| Repositorio o copia evaluada | `https://github.com/antoniodlcd/lambda-architecture.git` (`Arquitectura Lambda Pura/lambda-architecture`) |
 | Rama | `laboratorio-llm` |
 | Commit inicial | `a2ca3352d23c54177fd803e36bf2fa8d7bb72abf` (`a2ca335`, 2026-09-08) |
 | Commit final (código y pruebas) | `df5ddb91c3488904ca92daaa106e5097474590d8` (`df5ddb9`, 2026-12-04) |
@@ -14,7 +13,7 @@
 | Agente/modelo y forma de acceso | Antigravity (local sobre workspace Windows con lectura, edición y terminal PowerShell) |
 | Sistema operativo usado | Windows 11 (`Microsoft Windows NT 10.0.26300.0`, `AMD64`), Python `3.12.10` (`venv`), Docker `29.8.0` / Compose `v5.5.1` |
 
-## 2. Resumen ejecutivo
+## 2. Resumen
 
 - **Necesidad o problema observado:** `data_sources/sensor_simulador.py` declaraba soporte multi-paciente, pero tenía `PACIENTE-100`, intervalo `0.01s` y un bucle infinito `while True` fijos, sin argumentos CLI ni cierre limpio del productor Kafka (`flush`/`close`).
 - **Mejora propuesta e implementada:** se añadieron argumentos CLI (`--patient-id`, `--max-samples`, `--interval-seconds`, `--topic`) con validación previa en `data_sources/sensor_simulador.py`, conteo de muestras intentadas/confirmadas/fallidas, cierre limpio de recursos y 6 pruebas unitarias en `tests/test_sensor_simulador.py`.
